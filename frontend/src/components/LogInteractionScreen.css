@@ -1,0 +1,36 @@
+.screen {
+  min-height: 100vh;
+  padding: 32px 40px;
+}
+
+.screen-header h1 {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0 0 4px 0;
+  letter-spacing: -0.01em;
+}
+
+.screen-subtitle {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  margin: 0 0 24px 0;
+}
+
+.screen-body {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 20px;
+  align-items: start;
+}
+
+.screen-main-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+@media (max-width: 900px) {
+  .screen-body {
+    grid-template-columns: 1fr;
+  }
+}

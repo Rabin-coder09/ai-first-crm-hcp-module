@@ -1,0 +1,41 @@
+:root {
+  --color-bg: #F7F8F9;
+  --color-surface: #FFFFFF;
+  --color-border: #E2E5E9;
+  --color-text-primary: #14181F;
+  --color-text-secondary: #5C6470;
+  --color-accent: #0B5F6B;
+  --color-accent-light: #E6F1F2;
+  --color-positive: #1D8A5E;
+  --color-neutral: #C9971F;
+  --color-negative: #C24A3F;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--color-bg);
+  color: var(--color-text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+input, textarea, select, button {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 4px;
+}
