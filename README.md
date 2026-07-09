@@ -122,8 +122,8 @@ differences noted below.
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-url>
-cd ai-crm-hcp-module
+git clone https://github.com/Rabin-coder09/ai-first-crm-hcp-module.git
+cd ai-first-crm-hcp-module
 ```
 
 ---
